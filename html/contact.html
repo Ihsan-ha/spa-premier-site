@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/contact.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="../index.html" aria-label="Accueil SPA">
+            <img src="../image/SPA_web-2026-.png" alt="SPA">
+        </a>
+
+        <nav class="main-nav" aria-label="Navigation principale">
+            <a href="../index.html">Accueil</a>
+            <a href="a-propos.html">À propos</a>
+            <a href="don.html">Don</a>
+            <a href="produits.html">Produits</a>
+        </nav>
+
+        <div class="header-left">
+            <a href="recherche.html" aria-label="Rechercher">🔍</a>
+            <a href="panier.html" aria-label="Panier">🛒</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-content contact-box">
+            <h1>Contact</h1>
+            <form class="contact-form" action="https://formspree.io/f/xkjnkapv" method="POST">
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Votre email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Ecrivez votre message" required></textarea>
+
+                <input type="hidden" name="_subject" value="Nouveau message depuis le site SPA">
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+
+            <div class="socials">
+                <a href="https://www.instagram.com/la_spa/?hl=fr" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                    <img src="../image/logo%20instagram" alt="Instagram" class="social-icon">
+                </a>
+                <a href="https://www.youtube.com/@LaSPAofficiel" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube">
+                    <img src="../image/logoyoutube" alt="YouTube" class="social-icon">
+                </a>
+                <a href="erreur404.html" class="social-link" aria-label="Facebook">
+                    <img src="../image/logo%20facebook.svg" alt="Facebook" class="social-icon">
+                </a>
+            </div>
+    
+
+        <div class="footer-links">
+            <a href="mentionlegales.html">Mentions légales</a>
+            <a href="policonfiden.html">Politique de confidentialité</a>
+            <a href="contact.html">Contact</a>
+            <a href="accesibilitée.html">Accessibilité</a>
+        </div>
+
+        <p class="copyright">© 2026 SPA. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>

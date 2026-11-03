@@ -1,0 +1,60 @@
+﻿body {
+    background: #000;
+    color: #fff;
+}
+
+.page-content {
+    text-align: left;
+}
+
+.page-content h1 {
+    margin-bottom: 1rem;
+    color: #f58220;
+}
+
+.page-content p {
+    line-height: 1.8;
+}
+
+.policy-pdf-link {
+    display: inline-block;
+    margin-top: 0.75rem;
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    background: #f58220;
+    color: #fff;
+    font-weight: 700;
+}
+
+.policy-pdf-link:hover {
+    background: #d9650b;
+    color: #fff;
+}
+
+.about-content {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 2.5rem 3rem;
+}
+
+.about-content h1 {
+    font-size: clamp(1.8rem, 4vw, 2.7rem);
+}
+
+.about-content p {
+    margin-bottom: 1.25rem;
+    font-size: 1.05rem;
+}
+
+.about-highlight {
+    margin-top: 2rem;
+    color: #f58220;
+    font-size: 1.25rem !important;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .about-content {
+        padding: 1.5rem;
+    }
+}

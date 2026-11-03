@@ -1,0 +1,123 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Don</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/don.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="../index.html" aria-label="Accueil SPA">
+            <img src="../image/SPA_web-2026-.png" alt="SPA">
+        </a>
+
+        <nav class="main-nav" aria-label="Navigation principale">
+            <a href="../index.html">Accueil</a>
+            <a href="apropos.html">À propos</a>
+            <a href="don.html" aria-current="page">Don</a>
+            <a href="produits.html">Produits</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="recherche.html" aria-label="Rechercher">🔍</a>
+            <a href="panier.html" aria-label="Panier">🛒</a>
+        </div>
+    </header>
+
+
+
+
+    <main class="don-page">
+        <div class="don-background-overlay" aria-hidden="true"></div>
+        <section class="don-payment">
+            <h2>Paiement</h2>
+            <p class="secure-text">Toutes les transactions sont sécurisées et chiffrées.</p>
+
+            <form class="payment-form">
+                <div class="payment-methods">
+                    <label class="payment-option active">
+                        <input type="radio" name="payment" checked>
+                        <span class="radio-mark"></span>
+                        <span>Carte de crédit</span>
+                    </label>
+                    <div class="cards">
+                        <span class="card visa">VISA</span>
+                        <span class="card mastercard">
+                            <img src="../image/MasterCard_Logo" alt="Mastercard">
+                        </span>
+                    </div>
+                </div>
+
+                <div class="field-group">
+                    <label for="card-number">Numéro de carte</label>
+                    <input type="text" id="card-number" placeholder="Numéro de carte">
+                </div>
+
+                <div class="two-columns">
+                    <div class="field-group">
+                        <label for="expiry">Date d'expiration (MM/AA)</label>
+                        <input type="text" id="expiry" placeholder="Date d'expiration (MM/AA)">
+                    </div>
+                    <div class="field-group">
+                        <label for="cvc">Code de sécurité</label>
+                        <input type="text" id="cvc" placeholder="Code de securité">
+                    </div>
+                </div>
+
+                <div class="field-group">
+                    <label for="name">Nom sur la carte</label>
+                    <input type="text" id="name" placeholder="Nom sur la carte">
+                </div>
+
+                <label class="checkbox-row">
+                    <input type="checkbox" checked>
+                    <span>Utiliser l'adresse d'expédition comme adresse de facturation</span>
+                </label>
+
+
+    <div class="alternative-payments">
+    <button
+        type="button"
+        class="paypal-button"
+        onclick="window.open('https://www.paypal.com/fr/home', '_blank', 'noopener,noreferrer')"
+    >
+        Se connecter avec PayPal
+    </button>
+</div>
+
+
+
+                <button type="submit" class="submit-btn">Vérifier la commande</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+    
+
+            <div class="socials">
+                <a href="https://www.instagram.com/la_spa/?hl=fr" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                    <img src="../image/logo%20instagram" alt="Instagram" class="social-icon">
+                </a>
+                <a href="https://www.youtube.com/@LaSPAofficiel" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube">
+                    <img src="../image/logoyoutube" alt="YouTube" class="social-icon">
+                </a>
+                <a href="erreur404.html" class="social-link" aria-label="Facebook">
+                    <img src="../image/logo%20facebook.svg" alt="Facebook" class="social-icon">
+                </a>
+            </div>
+        
+            <div class="footer-links">
+                <a href="mentions-legales.html">Mentions légales</a>
+                <a href="politique-confidentialite.html">Politique de confidentialité</a>
+                <a href="contact.html">Contact</a>
+                <a href="accessibilite.html">Accessibilité</a>
+            </div>
+
+        <p class="copyright"> &copy; 2026 SPA. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>

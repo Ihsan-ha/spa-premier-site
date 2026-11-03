@@ -1,0 +1,49 @@
+﻿body {
+    background: #000;
+    color: #fff;
+}
+
+.accessibility-content {
+    width: min(900px, 92%);
+    margin: 2rem auto;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    text-align: left;
+}
+
+.accessibility-content h1 {
+    margin-bottom: 1.5rem;
+    color: #f58220;
+    font-size: clamp(1.8rem, 4vw, 2.7rem);
+}
+
+.accessibility-content h2 {
+    margin: 2rem 0 0.75rem;
+    color: #f58220;
+    font-size: clamp(1.2rem, 3vw, 1.5rem);
+}
+
+.accessibility-content p,
+.accessibility-content li {
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.accessibility-content ul {
+    padding-left: 1.4rem;
+}
+
+.accessibility-content a {
+    color: #f58220;
+    font-weight: 700;
+}
+
+.accessibility-content a:hover {
+    color: #ffb36b;
+}
+
+@media (max-width: 600px) {
+    .accessibility-content p,
+    .accessibility-content li {
+        font-size: 1rem;
+    }
+}

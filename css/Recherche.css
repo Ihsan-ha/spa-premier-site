@@ -1,0 +1,54 @@
+﻿.search-page {
+	max-width: 800px;
+}
+
+.search-page h1 {
+	color: #f58220;
+}
+
+.search-form {
+	margin-top: 2rem;
+}
+
+.search-form label {
+	display: block;
+	margin-bottom: 0.6rem;
+	color: #fff;
+	font-weight: bold;
+}
+
+.search-row {
+	display: flex;
+	gap: 0.8rem;
+}
+
+.search-row input {
+	flex: 1;
+	padding: 0.8rem 1rem;
+	border: 1px solid #f2d2b8;
+	border-radius: 8px;
+	font-size: 1rem;
+}
+
+.search-row button {
+	margin-top: 0;
+}
+
+.quick-links {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 1rem;
+	margin-top: 2rem;
+}
+
+.quick-links a {
+	color: #f58220;
+	font-weight: bold;
+}
+
+@media (max-width: 600px) {
+	.search-row {
+		flex-direction: column;
+	}
+}
